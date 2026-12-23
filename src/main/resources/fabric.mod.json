@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "i-am-paid",
+	"version": "${version}",
+	"name": "I am Paid",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Tiji"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/i-am-paid/icon.png",
+	"environment": "server",
+	"entrypoints": {
+		"main": [
+          "cc.tijiisreal.iampaid.IAmPaid"
+		]
+	},
+	"mixins": [
+		"i-am-paid.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

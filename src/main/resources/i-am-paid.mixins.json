@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "cc.tijiisreal.iampaid.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "AcceptTransferInject",
+    "LoginFailInject",
+    "LoginInject",
+    "datatransfer.PlayerDataTransferInject",
+    "datatransfer.StatsAndAdvancementsTransferInject"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+	}
+}
